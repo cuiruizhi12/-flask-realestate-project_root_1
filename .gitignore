@@ -1,0 +1,15 @@
+﻿# virtual env
+.venv/
+
+# database
+*.db
+
+# python
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+
+# env
+.env
